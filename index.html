@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF² - Convert Your PDF</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0b1622;
+            color: white;
+            text-align: center;
+        }
+        h1 {
+            color: #00bfff;
+            margin-top: 50px;
+        }
+        .container {
+            margin: 40px auto;
+            padding: 30px;
+            border: 2px dashed #00bfff;
+            width: 300px;
+            border-radius: 10px;
+            background-color: #101a27;
+        }
+        .container input {
+            margin: 20px 0;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #00bfff;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #008ccc;
+        }
+        .pricing {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+            gap: 20px;
+        }
+        .price-card {
+            background: #101a27;
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+        }
+        .price-card h3 {
+            color: #00bfff;
+        }
+    </style>
+</head>
+<body>
+    <h1>PDF²</h1>
+    <p>Because once isn’t enough.</p>
+
+    <div class="container">
+        <h2>Convert Your PDF</h2>
+        <input type="file" id="fileInput">
+        <br>
+        <button onclick="convertPDF()">Convert Now</button>
+    </div>
+
+    <div class="pricing">
+        <div class="price-card">
+            <h3>Free</h3>
+            <p>1 Conversion/month<br>Price: $0</p>
+        </div>
+        <div class="price-card">
+            <h3>Pro</h3>
+            <p>Unlimited conversions<br>Price: $19.99/mo</p>
+        </div>
+        <div class="price-card">
+            <h3>Enterprise</h3>
+            <p>Billions of PDFs<br>Contact Sales</p>
+        </div>
+    </div>
+
+    <script>
+        function convertPDF() {
+            const file = document.getElementById("fileInput").files[0];
+            if (file) {
+                alert("File uploaded: " + file.name);
+            } else {
+                alert("Please choose a file first!");
+            }
+        }
+    </script>
+</body>
+</html>
